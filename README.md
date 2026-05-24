@@ -66,9 +66,14 @@ Coffee shops generate massive transactional data every day. Our goal was to anal
 
 ---
 
-## 👥 Team
+## 👥 Team — Predict Pirates
 
-**Predict Pirates** — Data Hackathon Participants
+| Name | GitHub |
+|------|--------|
+| Nur E Jannat Prachurja | [@neupra](https://github.com/neupra) |
+| Abu Anas | [@A-Anas-17](https://github.com/A-Anas-17) |
+| Moshiur Rahman Sabbir | 
+
 
 ---
 
